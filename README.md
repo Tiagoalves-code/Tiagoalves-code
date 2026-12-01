@@ -1,6 +1,6 @@
-<a href="https://github.com/"> 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:160c24,45:54216d,100:b65ad5&height=220&section=header&text=TIAGO%20ALVES&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Physics%20%7C%20Particle%20Physics%20%7C%20Scientific%20Computing&descSize=16&descAlignY=60" alt="Purple space themed banner reading Tiago Alves" />
-</a>
+<p align="center">
+  <img width="100%" src="./assets/cosmic-ray-pixel-art.png" alt="Pixel art: a cosmic ray creates a violet particle shower over observatories beneath a starry night sky" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Physics-Master's%20student-9b59b6?style=for-the-badge&labelColor=21152d" alt="Physics master's student" />
@@ -40,3 +40,4 @@
 <p align="center"><sub>✦ Curious about the universe, one simulation at a time. ✦</sub></p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:160c24,45:54216d,100:b65ad5&height=100&section=footer" alt="Purple wave footer" />
+
