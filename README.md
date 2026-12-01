@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./cosmic-ray-pixel-art.png" alt="Pixel art: a cosmic ray creates a violet particle shower over observatories beneath a starry night sky" />
+  <img width="100%" src="./cosmic-ray-pixel-art.png" alt="Pixel art banner for Tiago Alves Pereira with a cosmic-ray shower aimed at observatory detectors and tags for AI, machine learning, scientific computing, Monte Carlo simulations, Python, JS, CSS, and HTML" />
 </p>
 
 <p align="center">
@@ -40,4 +40,5 @@
 <p align="center"><sub>✦ Curious about the universe, one simulation at a time. ✦</sub></p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:160c24,45:54216d,100:b65ad5&height=100&section=footer" alt="Purple wave footer" />
+
 
