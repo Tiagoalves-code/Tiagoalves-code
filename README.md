@@ -23,9 +23,9 @@
 
 <h2>📂 Featured Project</h2>
 
-<table>
+<table align="left" width="48%">
   <tr>
-    <td width="700">
+    <td width="420">
       <a href="https://github.com/Tiagoalves-code/Atmospheric-lepton-flux---MCEq">
         <img width="100%" src="./assets/atmospheric-lepton-flux-mceq.png" alt="Pixel art of a cosmic-ray air shower above observatory detectors, with atmospheric lepton flux spectra" />
       </a>
