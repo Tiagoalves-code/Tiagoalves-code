@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/cosmic-ray-pixel-art.png" alt="Pixel art: a cosmic ray creates a violet particle shower over observatories beneath a starry night sky" />
+  <img width="100%" src="./cosmic-ray-pixel-art.png" alt="Pixel art: a cosmic ray creates a violet particle shower over observatories beneath a starry night sky" />
 </p>
 
 <p align="center">
