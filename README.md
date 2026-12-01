@@ -21,6 +21,22 @@
 - Numerical simulation and scientific data analysis
 - Programming for research and computational applications
 
+<h2>📂 Featured Project</h2>
+
+<table>
+  <tr>
+    <td width="700">
+      <a href="https://github.com/Tiagoalves-code/Atmospheric-lepton-flux---MCEq">
+        <img width="100%" src="./assets/atmospheric-lepton-flux-mceq.png" alt="Pixel art of a cosmic-ray air shower above observatory detectors, with atmospheric lepton flux spectra" />
+      </a>
+      <h3>Atmospheric Lepton Flux — MCEq</h3>
+      <p><strong>PYTHON · JUPYTER NOTEBOOKS · SCIENTIFIC COMPUTING</strong></p>
+      <p>Models and analyzes atmospheric muon and neutrino fluxes using MCEq and cosmic-ray models. Explore how the results change with hadronic interactions, primary composition, zenith angle, and atmospheric profiles, including IceCube and Pierre Auger scenarios.</p>
+      <p><code>MCEq</code> <code>crflux</code> <code>Python</code> <code>Jupyter</code> <code>NumPy</code> <code>SciPy</code> <code>Matplotlib</code></p>
+      <a href="https://github.com/Tiagoalves-code/Atmospheric-lepton-flux---MCEq"><img src="https://img.shields.io/badge/View%20repository-↗-9b59b6?style=for-the-badge&labelColor=21152d" alt="View repository" /></a>
+    </td>
+  </tr>
+</table>
 <h2>🛠️ Tools in my orbit</h2>
 
 <p align="left">
@@ -40,5 +56,4 @@
 <p align="center"><sub>✦ Curious about the universe, one simulation at a time. ✦</sub></p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:160c24,45:54216d,100:b65ad5&height=100&section=footer" alt="Purple wave footer" />
-
 
